@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T16:26:43.007740",
+  "generated_at": "2026-12-30T04:29:22.891125",
   "source": "yangshipin.cn (GitHub Actions CI)",
   "total": 57,
-  "success": 36,
-  "failed": 21
+  "success": 53,
+  "failed": 4
 }
